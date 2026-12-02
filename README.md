@@ -1,6 +1,11 @@
 # PSII-Modernization-Enhanced-ENG
 This is an expanded version of the Modernization mod for Phantasy Star II
 
+Database match: Phantasy Star II (USA, Europe) (Rev A)
+Database: No-Intro: Genesis (v. 20210226-213851)
+File/ROM SHA-1: 0711080E968490A6B8C5FAFBB9DB3E62BA597231
+File/ROM CRC32: 904FA047
+
 ================================================================================
 PHANTASY STAR II: MODERNIZATION — ENHANCED EDITION
 List of Additions & Changes vs. Original "Phantasy Star II Modernization" Mod
